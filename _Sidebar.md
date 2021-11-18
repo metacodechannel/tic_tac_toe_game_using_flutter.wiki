@@ -1,0 +1,1 @@
+![Sample image from the iPhone 13 mini](https://github.com/metacodechannel/tic_tac_toe_game_using_flutter/blob/main/assets/Simulator%20Screen%20Shot%20-%20iPhone%2013%20mini%20-%202021-11-18%20at%2017.32.12.png)
